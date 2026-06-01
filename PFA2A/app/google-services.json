@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "497800563299",
+    "project_id": "pfa-2a-a499d",
+    "storage_bucket": "pfa-2a-a499d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497800563299:android:91f62c27bd37ae87564656",
+        "android_client_info": {
+          "package_name": "com.azerty.pfa2a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEBMdnc1utTZhXqVvZ7-GjsIlscjeWJPo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497800563299:android:947fe2efe47b93ef564656",
+        "android_client_info": {
+          "package_name": "com.example.pfa_2a"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEBMdnc1utTZhXqVvZ7-GjsIlscjeWJPo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
