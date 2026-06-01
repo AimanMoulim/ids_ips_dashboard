@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+firebase-admin
+watchdog
+python-dotenv
+geoip2
